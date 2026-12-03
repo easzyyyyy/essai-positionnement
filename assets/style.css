@@ -138,8 +138,8 @@ sup{font-size:.7em;line-height:0}
 .foot p{max-width:80ch;margin-bottom:var(--s3)}
 
 @media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr;gap:var(--s6)}
-  .cols{grid-template-columns:1fr;gap:var(--s4)}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:var(--s6)}
+  .cols{grid-template-columns:minmax(0,1fr);gap:var(--s4)}
   .cols>.body,.cols h2{grid-column:1}
   .plate-fig{grid-template-columns:1fr;gap:var(--s3)}
   .plate-fig figcaption{padding-top:var(--s3)}
